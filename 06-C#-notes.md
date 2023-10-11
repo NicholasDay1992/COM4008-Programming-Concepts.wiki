@@ -10,7 +10,7 @@ First, it's advisable to check that you have .NET installed on your device. Open
 
 If your <TargetFramework> value in the .csproj file specifies a different version number, then you'll need to update this to match:
 
-`<TargetFramework> net7.0 </TargetFramework>`
+`<TargetFramework>net7.0</TargetFramework>`
 
 Then, attempt to build the application with the following command: 
 
