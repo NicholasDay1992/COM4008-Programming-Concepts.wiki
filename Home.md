@@ -5,6 +5,7 @@ In week 1 we explore the basic concepts in Python
 
 ### Week 02: Alternate Languages 
 In week 2 we explore the concepts in C, C++, C# and Java.
+[C# support](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/wiki/06-C%23-notes)
 
 ### Week 03: Game Frameworks 
 In week 3 we explore some useful frameworks for developing a simple game in each of the languages.
