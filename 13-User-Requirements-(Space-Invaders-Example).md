@@ -8,3 +8,5 @@
 # Design 
 
 ![use case](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/14%20Design/Use%20Case%201.png)
+
+![class diagram](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/14%20Design/Class%20Diagram%201.png)
