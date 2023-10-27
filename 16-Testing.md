@@ -17,6 +17,8 @@ An example test case would be to ensure that the defender does not go offscreen 
 
 ![left_most](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/16%20Test%20Driven%20Development/invader%20left%20most.png)
 
+To save having to continually test left and right boundaries every time, I set up some unit tests. 
+First time I ran the tests, the left boundary failed, as seen here:
 
 ![pytest1](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/16%20Test%20Driven%20Development/test_player%201.png)
 )
