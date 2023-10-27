@@ -21,7 +21,6 @@ To save having to continually test left and right boundaries every time, I set u
 First time I ran the tests, the left boundary failed, as seen here:
 
 ![pytest1](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/16%20Test%20Driven%20Development/test_player%201.png)
-)
 
-This boundary issue was rectified, and the unit tests re-run, this time successfully:
+This issue that caused was that 0 was not being detected due to the comparison operator >= being used rather than >.  Therefore, with this rectified, the unit-test re-ran successfully next time:
 ![pytest2](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/16%20Test%20Driven%20Development/test_player%202.png)
