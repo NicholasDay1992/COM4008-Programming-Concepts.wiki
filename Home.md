@@ -1,4 +1,4 @@
-Welcome to the COM4008-Programming-Concepts wiki!
+👋 Welcome to the COM4008-Programming-Concepts wiki! 👨‍💻
 
 ### Week 01: Python 
 In week 1 we explore the basic concepts in Python.  
@@ -19,10 +19,10 @@ In week 3 we explore some useful frameworks for developing a simple game in each
 
 ### Week 04: Software Engineering
 In week 4 we explore crucial stages of project development and discuss the best practices used in industry today.   
-  [Session 13 - Requirements](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/wiki/13-User-Requirements-(Space-Invaders-Example)) 
-  [Session 14 - Design](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/wiki/14-Design)
-  [Session 15 - Reliable Coding_Debugging]()
-  [Session 16 - Testing](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/wiki/16-Testing)
+  [Session 13 - Requirements](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/wiki/13-User-Requirements-(Space-Invaders-Example)).  
+  [Session 14 - Design](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/wiki/14-Design). 
+  [Session 15 - Reliable Coding_Debugging](). 
+  [Session 16 - Testing](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/wiki/16-Testing). 
 
 ### Week 05: Presentations 
 Week 5 is your chance to shine! We look forward to seeing what you've created!
