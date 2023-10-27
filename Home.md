@@ -15,7 +15,11 @@ In week 2 we explore the concepts in C, C++, C# and Java.
   [Session 8 - TCA 30%]()  
 
 ### Week 03: Game Frameworks 
-In week 3 we explore some useful frameworks for developing a simple game in each of the languages.
+In week 3 we explore some useful frameworks for developing a simple game in each of the languages.  
+  [Session 9 - PyGame](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/wiki/09-PyGame). 
+  [Session 10 - Greenfoot](). 
+  [Session 11 - Unity](). 
+  [Session 12 - Unreal Engine]().    
 
 ### Week 04: Software Engineering
 In week 4 we explore crucial stages of project development and discuss the best practices used in industry today.   
