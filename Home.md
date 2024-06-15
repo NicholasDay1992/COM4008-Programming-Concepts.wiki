@@ -1,17 +1,19 @@
 👋 Welcome to the COM4008-Programming-Concepts wiki! 👨‍💻
 
-### Curriculum: 
+### Python Basics:  
   [01 Python Basics](https://www.youtube.com/watch?v=9yCSlN2VLSQ)  
   [02 Python Conditionals](https://www.youtube.com/watch?v=cNAdWBN9GAs)  
   [03 Python OOP](https://www.youtube.com/watch?v=RZeZ1Ig0T_E)  
   [04 Python Types](https://www.youtube.com/watch?v=MDZX59Lrc_g)  
+
+### Python Libraries: 
   [05 Python Exceptions & Validation] Coming soon...  
-    [06 Python Imports & APIs] Coming soon...   
-  [07 Python Numpy](https://www.youtube.com/watch?v=Ob_BkERxOFk)
+  [06 Python Imports & APIs] Coming soon...   
+  [07 Python Numpy](https://www.youtube.com/watch?v=Ob_BkERxOFk). 
   [08 Python Web](https://www.youtube.com/watch?v=tAWcD0QELis) 
 
 ### Game Frameworks 
-Here we explore some useful frameworks for developing a simple game in each of the languages.  
+Here we explore some useful frameworks for developing a simple game in Python's PyGame and C#'s Unity.
   [09 PyGame I](https://www.youtube.com/watch?v=HGZy4aLKGmI)
   [10 PyGame II] Coming soon...   
   [11 Unity I]().    
