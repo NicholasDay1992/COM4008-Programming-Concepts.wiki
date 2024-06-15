@@ -1,5 +1,7 @@
 👋 Welcome to the COM4008-Programming-Concepts wiki! 👨‍💻
 
+🎥 [COM4008 YouTube Playlist](https://www.youtube.com/playlist?list=PL9HfA4ZKbzinLLOQ_9SvyxrPsUde-9Gin) 🎥
+
 ### Python Basics:
 The basics - start here if you're new to programming.    
   [01 Python Basics](https://www.youtube.com/watch?v=9yCSlN2VLSQ)  
