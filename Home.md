@@ -16,7 +16,7 @@ With basics down, let's explore some useful libraries to extend what we can do i
 
 ### Game Frameworks 
 Here we explore some useful frameworks for developing a simple game in Python's PyGame and C#'s Unity.  
-  [09 PyGame I](https://www.youtube.com/watch?v=HGZy4aLKGmI). 
+  [09 PyGame I](https://www.youtube.com/watch?v=HGZy4aLKGmI).  
   [10 PyGame II] Coming soon...   
   [11 Unity I]().    
   [12 Unity II]().       
