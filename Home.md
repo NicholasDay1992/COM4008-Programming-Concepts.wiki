@@ -1,12 +1,14 @@
 👋 Welcome to the COM4008-Programming-Concepts wiki! 👨‍💻
 
-### Python Basics:  
+### Python Basics:
+The basics - start here if you're new to programming.    
   [01 Python Basics](https://www.youtube.com/watch?v=9yCSlN2VLSQ)  
   [02 Python Conditionals](https://www.youtube.com/watch?v=cNAdWBN9GAs)  
   [03 Python OOP](https://www.youtube.com/watch?v=RZeZ1Ig0T_E)  
   [04 Python Types](https://www.youtube.com/watch?v=MDZX59Lrc_g)  
 
 ### Python Libraries: 
+With basics down, let's explore some useful libraries to extend what we can do in Python.  
   [05 Python Exceptions & Validation] Coming soon...  
   [06 Python Imports & APIs] Coming soon...   
   [07 Python Numpy](https://www.youtube.com/watch?v=Ob_BkERxOFk)  
@@ -21,8 +23,8 @@ Here we explore some useful frameworks for developing a simple game in Python's 
 
 ### Software Engineering
 Here we explore crucial stages of project development and discuss the best practices used in industry today.   
-  [13 Software Development Approaches](https://youtu.be/yP7wq6Q8zaM).  
-  [14 Design](https://youtu.be/eXiX5Zr-MN8).   
+  [13 Software Development Approaches - Waterfall to Agile](https://youtu.be/yP7wq6Q8zaM).  
+  [14 Design - UML to Wireframing and Storyboarding](https://youtu.be/eXiX5Zr-MN8).   
   [15 Reliable Coding_Debugging] Coming soon...   
   [16 Testing] Coming soon...
 
