@@ -9,8 +9,7 @@
 ### Python Libraries: 
   [05 Python Exceptions & Validation] Coming soon...  
   [06 Python Imports & APIs] Coming soon...   
-  [07 Python Numpy](https://www.youtube.com/watch?v=Ob_BkERxOFk). 
-    
+  [07 Python Numpy](https://www.youtube.com/watch?v=Ob_BkERxOFk)
   [08 Python Web](https://www.youtube.com/watch?v=tAWcD0QELis) 
 
 ### Game Frameworks 
