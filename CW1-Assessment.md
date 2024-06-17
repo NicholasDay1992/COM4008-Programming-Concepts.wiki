@@ -23,11 +23,18 @@ _Please note that tutors will want to view progress made on this assignment in c
 
 # Marking Criteria and Guidelines: 
 
-
-Your commit history should show your development and debugging activities. Marks will be lost for failure to provide a commit history.
+## Getting started - minimum requirements for your game: 
+* Select a suitable Object-Oriented Programming language (e.g. Python, Java, C#, C++, JS etc) and framework (PyGame, Greenfoot, MonoGame, Unity etc). 
+* Create a 2D game with a minimum of one level. 
+* The playable character should have some form of attribute (health, energy, magic, strength etc) level which can increase or decrease. 
+* The playable character should be able to collect and store items and then use items.
+* There should be some form of ‘opposition’ (e.g. enemies, time limit, reduction in energy as player moves around the level etc.) that makes the objective of the game more challenging to achieve.
 
 ## Implementation of your idea, with version control (60 marks)
 It is strongly recommended that you think through the design of your application before implementation. After you have considered various approaches and selected the optimal approach for your scenario. The next part of the assignment is to implement this design in an object-oriented language (Python, C++, Java etc) of your choice. In addition to writing code that compiles and runs.
+
+Your commit history should show your development and debugging activities. Marks will be lost for failure to provide a commit history.
+
 
 ## Code Quality guidelines (10 marks)
 Quality code adheres to coding standards, best practices, and principles such as simplicity, clarity, consistency, modularity, and robustness, resulting in software that is easier to maintain, less error-prone, and more scalable. Coding should also comply with coding standards and idioms specific to the language chosen. For example, if you implement your solution in Python, ensure that you use ‘[snake_case](https://en.wikipedia.org/wiki/Snake_case)’ for your variables and methods.
