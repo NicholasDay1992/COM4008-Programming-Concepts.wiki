@@ -14,4 +14,9 @@ _Please note that tutors will want to view progress made on this assignment in c
 
 # Submission Practicalities: 
 
+* Group presentation which features the demonstration of your game.
+* Submit a document to TurnItIn that contains a copy of your source code (for similarity check), adhering to the code quality recommendations and your team’s GitHub URL that features a wiki documenting the development of your game. 
+
+
 # Marking Criteria and Guidelines: 
+
