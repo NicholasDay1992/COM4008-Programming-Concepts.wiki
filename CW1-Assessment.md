@@ -33,11 +33,25 @@ _Please note that tutors will want to view progress made on this assignment in c
 ## Implementation of your idea, with version control (60 marks)
 It is strongly recommended that you think through the design of your application before implementation. After you have considered various approaches and selected the optimal approach for your scenario. The next part of the assignment is to implement this design in an object-oriented language (Python, C++, Java etc) of your choice. In addition to writing code that compiles and runs.
 
+
+-	Identify suitable team-members and discuss a suitable game concept. 
+-	Create a GitHub repository and invite other team members to collaborate. 
+-	Meet regularly (!) and document your meetings so you can track your progress
+
 Your commit history should show your development and debugging activities. Marks will be lost for failure to provide a commit history.
 
 
 ## Code Quality guidelines (10 marks)
 Quality code adheres to coding standards, best practices, and principles such as simplicity, clarity, consistency, modularity, and robustness, resulting in software that is easier to maintain, less error-prone, and more scalable. Coding should also comply with coding standards and idioms specific to the language chosen. For example, if you implement your solution in Python, ensure that you use ‘[snake_case](https://en.wikipedia.org/wiki/Snake_case)’ for your variables and methods.
+
+Collaboration, Documentation, and Code Quality guidelines:
+. 
+-	Identify issues early. The earlier they are identified, the easier it is to address them. 
+-	Commit changes to the repository as you progress (so that your contributions can be verified).
+-	Make use of the GitHub wiki feature to document significant features and updates as you progress.
+-	Ahead of submission and presentation, make sure your code is nicely formatted and indented. Also add class and method comments to summarise key functionality (per the convention of the language). 
+
+
 
 ## Examples of ‘test cases’ (10 marks)
 Furthermore, you’re required to design and document tests for your application to ensure reliability and consistency. Example tests may include: 
