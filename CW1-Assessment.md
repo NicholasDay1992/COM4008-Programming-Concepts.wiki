@@ -1,6 +1,6 @@
 # Learning Outcomes for COM4008:
 
-### 1️⃣: Define programming concepts.
+### 1️⃣: Communicate programming concepts correctly.
 ### 2️⃣: Utilise problem-solving skills to develop a working solution to a brief.
 ### 3️⃣: Collaborate on a team project with version control. 
 
