@@ -26,13 +26,13 @@ _Please note that tutors will want to view progress made on this assignment in c
 
 Your commit history should show your development and debugging activities. Marks will be lost for failure to provide a commit history.
 
-Implementation of your idea, with version control (60 marks)
+## Implementation of your idea, with version control (60 marks)
 It is strongly recommended that you think through the design of your application before implementation. After you have considered various approaches and selected the optimal approach for your scenario. The next part of the assignment is to implement this design in an object-oriented language (Python, C++, Java etc) of your choice. In addition to writing code that compiles and runs.
 
-Code Quality guidelines (10 marks)
+## Code Quality guidelines (10 marks)
 Quality code adheres to coding standards, best practices, and principles such as simplicity, clarity, consistency, modularity, and robustness, resulting in software that is easier to maintain, less error-prone, and more scalable. Coding should also comply with coding standards and idioms specific to the language chosen. For example, if you implement your solution in Python, ensure that you use ‘[snake_case](https://en.wikipedia.org/wiki/Snake_case)’ for your variables and methods.
 
-Examples of ‘test cases’:  (10 marks)
+## Examples of ‘test cases’ (10 marks)
 Furthermore, you’re required to design and document tests for your application to ensure reliability and consistency. Example tests may include: 
 - Do all the player controls work reliably? What happens when the player meets the edge of the screen?
 - What happens when the player loses the game?
