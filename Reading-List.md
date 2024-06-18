@@ -17,18 +17,18 @@ Further Reading on Python - this will help you prepare for your second year modu
 ### 📚 Further Reading on other languages: 
 This reading is optional, but this may of interest if you want to progress onto more specialist types of applications.
 #### C / C++
-* Kernighan, B. and Ritchie, D. (1978). The C Programming Language. Prentice-Hall. ISBN: 978-0131101630 **Authors of the C programming language**
-* Stroustrup, B. (2013). The C++ Programming Language. Addison-Wesley. ISBN: 978-0275967307. **Author of the C++ Programming Language.**
-* Dale, N., Weems, C. and Richards, T. (2022). Programming and Problem Solving with C++. Jones and Bartlett. ISBN: 978-1284157321.
+* Kernighan, B. and Ritchie, D. (1978). The C Programming Language. Prentice-Hall. ISBN: 978-0131101630 **Authors of the C programming language - we have a copy in our office.**
+* Stroustrup, B. (2013). The C++ Programming Language. Addison-Wesley. ISBN: 978-0275967307. **Author of the C++ Programming Language - we have a copy in our office.**
+* Dale, N., Weems, C. and Richards, T. (2022). Programming and Problem Solving with C++. Jones and Bartlett. ISBN: 978-1284157321. **C++ and DSA - we have a copy in our office.**
 
 #### Java: 
-* Charatan, Q. and Kans, A. (2019). 4th Ed. Java in Two Semesters: Featuring JavaFX. Springer. ISBN: 978-3319994192
-* Kolling, M. (2017). Objects First with Java: A Practical Introduction Using BlueJ. Pearson. ISBN: 978-1292159041
-* Kolling, M. (2015). Introduction to Programming with Greenfoot: Object-Oriented Programming in Java with Games and Simulations. Pearson. ISBN: 978-0134054292.  
+* Charatan, Q. and Kans, A. (2019). 4th Ed. Java in Two Semesters: Featuring JavaFX. Springer. ISBN: 978-3319994192 **Comprehensive guide to Java, from the 90s AWT Graphics, through 00s JSwing to the latest JavaFX. There are copies in the BNU library.**
+* Kolling, M. (2017). Objects First with Java: A Practical Introduction Using BlueJ. Pearson. ISBN: 978-1292159041. **BlueJ is a free and educational environment to visualise the creation of objects from classes. We have a copy in our office.**
+* Kolling, M. (2015). Introduction to Programming with Greenfoot: Object-Oriented Programming in Java with Games and Simulations. Pearson. ISBN: 978-0134054292. **Book resource to accompany game development in Java's Greenfoot framework. We have a copy in our office.** 
 
 #### C#: 
 * Helsberg. A. (2010). The C# Programming Language (Covering C# 4.0). Addison-Wesley. ISBN: 978-0321741769. **Author of the C# Programming Language.**
 * Chan, J. (2015). C#: Learn C# in One Day and Learn It Well. C# for Beginners with Hands-on Project. **Small book for getting started quickly!**
-* 
-* Unity
+* Albahari, J. (2024). C# 12 in a Nutshell: The Definitive Reference. O'Reily. ISBN: 978-1098147440. **For the latest on C# .NET Core.**
+* Oseok, J. (2024). Unity Game Development: A Beginner's Guide to Game Programming | 2024. ISBN: 979-8323898428. **Book resource to accompany game development in the Unity engine.** 
 
