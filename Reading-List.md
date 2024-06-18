@@ -11,8 +11,8 @@ Further Reading on Python - this will help you prepare for your second year modu
 ### 📚 Further Reading on other languages: 
 This reading is optional, but this may of interest if you want to progress onto more specialist types of applications.
 #### C / C++
-* Kernighan, B. and Ritchie, D. (1978). The C Programming Language. Prentice-Hall. ISBN: 978-0131101630
-* Stroustrup, B. (2013). The C++ Programming Language. Addison-Wesley. ISBN: 978-0275967307
+* Kernighan, B. and Ritchie, D. (1978). The C Programming Language. Prentice-Hall. ISBN: 978-0131101630 **Authors of the C programming language**
+* Stroustrup, B. (2013). The C++ Programming Language. Addison-Wesley. ISBN: 978-0275967307. **Author of the C++ Programming Language.**
 * Dale, N., Weems, C. and Richards, T. (2022). Programming and Problem Solving with C++. Jones and Bartlett. ISBN: 978-1284157321.
 
 #### Java: 
@@ -21,6 +21,8 @@ This reading is optional, but this may of interest if you want to progress onto 
 * Kolling, M. (2015). Introduction to Programming with Greenfoot: Object-Oriented Programming in Java with Games and Simulations. Pearson. ISBN: 978-0134054292.  
 
 #### C#: 
+* Helsberg. A. (2010). The C# Programming Language (Covering C# 4.0). Addison-Wesley. ISBN: 978-0321741769. **Author of the C# Programming Language.**
+* Chan, J. (2015). C#: Learn C# in One Day and Learn It Well. C# for Beginners with Hands-on Project. **Small book for getting started quickly!**
 * 
 * Unity
 
