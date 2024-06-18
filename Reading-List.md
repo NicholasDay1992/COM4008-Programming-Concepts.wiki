@@ -22,8 +22,8 @@ This reading is optional, but this may of interest if you want to progress onto 
 * Kolling, M. (2015). Introduction to Programming with Greenfoot: Object-Oriented Programming in Java with Games and Simulations. Pearson. ISBN: 978-0134054292.  
 
 
-🎥 ### Video lecture series 
-David Malan from Harvard has produced some excellent video lectures that introduce topics in Computer Science and Python programming.
+🎥 ### Video lecture series.  
+   David Malan from Harvard has produced some excellent video lectures that introduce topics in Computer Science and Python programming.
 
 * [2024 CS50P - Introduction to Python](https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V) 
 * [2024 CS50x - General Introduction to Computer Science](https://www.youtube.com/playlist?list=PLhQjrBD2T381WAHyx1pq-sBfykqMBI7V4)
