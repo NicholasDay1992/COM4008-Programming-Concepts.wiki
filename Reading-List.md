@@ -8,8 +8,9 @@ Further Reading on Python - this is your 'next level' in Second Year - COM5013 A
 * [Lee, K.D. & Hubbard, S. (2024). 2nd Ed. Data Structures and Algorithms in Python. Springer. ISBN: 978-3319130712](https://link.springer.com/book/10.1007/978-3-031-42209-6?source=shoppingads&locale=en-gb&gad_source=1&gclid=Cj0KCQjw97SzBhDaARIsAFHXUWDt_ihfvDNYsJazJmEltDpFLpuzelIYEP721E63KrRTVf9mdJCy68EaAn8EEALw_wcB).
 
 ### Further Reading on other languages: 
+This reading is optional, but this may of interest if you want to progress onto more specialist types of applications.
 #### C / C++
-* Kernighan and Ritchie's C Programming book 
+* [Kernighan, B. and Ritchie, D. (1978). The C Programming Language. Prentice-Hall. ISBN: 978-0131101630]()
 * Bjarne's C++ book 
 C#: 
 * 
