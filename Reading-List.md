@@ -1,4 +1,4 @@
-In addition to our [COM4008 Lecture Recordings](https://www.youtube.com/playlist?list=PL9HfA4ZKbzinLLOQ_9SvyxrPsUde-9Gin) you should read more widely on the fundamentals of Python and programming. 
+In addition to our [COM4008 Lecture Recordings](https://www.youtube.com/playlist?list=PL9HfA4ZKbzinLLOQ_9SvyxrPsUde-9Gin), here is some additional reading material and video series that should support you outside of teaching sessions. 
 
 Python: 
 * [McGrath, M. (2018) 2nd Ed. Python in easy steps. In Easy Steps Limited. ISBN: 978-1840788129](https://ineasysteps.com/products-page/python-easy-steps-2nd-edition/) **BNU have a copy of this book - go via KeyLinks**
