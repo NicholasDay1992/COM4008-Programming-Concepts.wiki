@@ -14,13 +14,15 @@ This reading is optional, but this may of interest if you want to progress onto 
 * Kernighan, B. and Ritchie, D. (1978). The C Programming Language. Prentice-Hall. ISBN: 978-0131101630
 * Stroustrup, B. (2013). The C++ Programming Language. Addison-Wesley. ISBN: 978-0275967307
 * Dale, N., Weems, C. and Richards, T. (2022). Programming and Problem Solving with C++. Jones and Bartlett. ISBN: 978-1284157321.
-#### C#: 
-* 
-* Unity
+
 #### Java: 
 * Charatan, Q. and Kans, A. (2019). 4th Ed. Java in Two Semesters: Featuring JavaFX. Springer. ISBN: 978-3319994192
 * Kolling, M. (2017). Objects First with Java: A Practical Introduction Using BlueJ. Pearson. ISBN: 978-1292159041
 * Kolling, M. (2015). Introduction to Programming with Greenfoot: Object-Oriented Programming in Java with Games and Simulations. Pearson. ISBN: 978-0134054292.  
+
+#### C#: 
+* 
+* Unity
 
 
 ### 🎥 Video lecture series:
