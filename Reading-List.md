@@ -8,6 +8,12 @@ In addition to our [COM4008 Lecture Recordings](https://www.youtube.com/playlist
 Further Reading on Python - this will help you prepare for your second year module COM5013 Algorithms and Data Structures:
 * [Lee, K.D. & Hubbard, S. (2024). 2nd Ed. Data Structures and Algorithms in Python. Springer. ISBN: 978-3319130712](https://link.springer.com/book/10.1007/978-3-031-42209-6?source=shoppingads&locale=en-gb&gad_source=1&gclid=Cj0KCQjw97SzBhDaARIsAFHXUWDt_ihfvDNYsJazJmEltDpFLpuzelIYEP721E63KrRTVf9mdJCy68EaAn8EEALw_wcB).
 
+### 🎥 Video lecture series:
+   David Malan from Harvard has produced some excellent video lectures that introduce topics in Computer Science and Python programming.
+
+* [2024 CS50P - Introduction to Python](https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V) 
+* [2024 CS50x - General Introduction to Computer Science](https://www.youtube.com/playlist?list=PLhQjrBD2T381WAHyx1pq-sBfykqMBI7V4)
+
 ### 📚 Further Reading on other languages: 
 This reading is optional, but this may of interest if you want to progress onto more specialist types of applications.
 #### C / C++
@@ -26,9 +32,3 @@ This reading is optional, but this may of interest if you want to progress onto 
 * 
 * Unity
 
-
-### 🎥 Video lecture series:
-   David Malan from Harvard has produced some excellent video lectures that introduce topics in Computer Science and Python programming.
-
-* [2024 CS50P - Introduction to Python](https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V) 
-* [2024 CS50x - General Introduction to Computer Science](https://www.youtube.com/playlist?list=PLhQjrBD2T381WAHyx1pq-sBfykqMBI7V4)
