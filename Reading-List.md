@@ -22,3 +22,6 @@ This reading is optional, but this may of interest if you want to progress onto 
 
 
 Furthermore, also review Harvard's CS50 video lecture series: 
+
+[2024 CS50P - Introduction to Python](https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V) 
+[2024 CS50x - General Introduction to Computer Science](https://www.youtube.com/playlist?list=PLhQjrBD2T381WAHyx1pq-sBfykqMBI7V4)
