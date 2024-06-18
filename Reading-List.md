@@ -1,5 +1,4 @@
-In addition to our [COM4008 Lecture Recordings](https://www.youtube.com/playlist?list=PL9HfA4ZKbzinLLOQ_9SvyxrPsUde-9Gin), this reading material and video series can support you outside of teaching sessions. 
-
+In addition to our [COM4008 Lecture Recordings](https://www.youtube.com/playlist?list=PL9HfA4ZKbzinLLOQ_9SvyxrPsUde-9Gin), it is highly advised that you read/listen/watch outside of teaching sessions. Here are resources we'd recommend to support your learning of the fundamentals:
 ### Python: 
 * [McGrath, M. (2018) 2nd Ed. Python in easy steps. In Easy Steps Limited. ISBN: 978-1840788129](https://ineasysteps.com/products-page/python-easy-steps-2nd-edition/) **BNU have a copy of this book - go via KeyLinks**
 
