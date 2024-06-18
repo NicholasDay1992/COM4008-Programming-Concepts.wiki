@@ -12,7 +12,8 @@ Further Reading on Python - this will help you prepare for your second year modu
 This reading is optional, but this may of interest if you want to progress onto more specialist types of applications.
 #### C / C++
 * Kernighan, B. and Ritchie, D. (1978). The C Programming Language. Prentice-Hall. ISBN: 978-0131101630
-* Bjarne's C++ book 
+* Stroustrup, B. (2013). The C++ Programming Language. Addison-Wesley. ISBN: 978-0275967307
+* Dale, N., Weems, C. and Richards, T. (2022). Programming and Problem Solving with C++. Jones and Bartlett. ISBN: 978-1284157321.
 #### C#: 
 * 
 * Unity
