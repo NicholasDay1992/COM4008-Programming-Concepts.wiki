@@ -10,15 +10,15 @@ Further Reading on Python - this will help you prepare for your second year modu
 ### Further Reading on other languages: 
 This reading is optional, but this may of interest if you want to progress onto more specialist types of applications.
 #### C / C++
-* [Kernighan, B. and Ritchie, D. (1978). The C Programming Language. Prentice-Hall. ISBN: 978-0131101630]()
+* Kernighan, B. and Ritchie, D. (1978). The C Programming Language. Prentice-Hall. ISBN: 978-0131101630
 * Bjarne's C++ book 
-C#: 
+#### C#: 
 * 
 * Unity
-Java: 
-* Charlatan, and Kans, Q. (2019). Java in Two Semesters.
-* Kolling, M. BlueJ book 
-* Kolling, M. Greenfoot book 
+#### Java: 
+* Charatan, Q. and Kans, A. (2019). 4th Ed. Java in Two Semesters: Featuring JavaFX. Springer. ISBN: 978-3319994192
+* Kolling, M. (2017). Objects First with Java: A Practical Introduction Using BlueJ. Pearson. ISBN: 978-1292159041
+* Kolling, M. (2015). Introduction to Programming with Greenfoot: Object-Oriented Programming in Java with Games and Simulations. Pearson. ISBN: 978-0134054292.  
 
 
 Furthermore, also review Harvard's CS50 video lecture series: 
