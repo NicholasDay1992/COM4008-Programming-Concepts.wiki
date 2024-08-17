@@ -5,6 +5,8 @@ In addition to our [COM4008 Lecture Recordings](https://www.youtube.com/playlist
 
 * [McGrath, M. (2024) 3rd Ed. Coding for beginners in easy steps: Modern Programming for All Ages. In Easy Steps Limited. ISBN: 978-1840789751](https://ineasysteps.com/products-page/coding-for-beginners-in-easy-steps-3rd-edition/) **3rd edition expected July 2024**
 
+* [Sweigart, A. (2016) 4th Ed. Invent Your Own Computer Games with Python. No Starch Press. ISBN: 978-1593277956](https://www.amazon.co.uk/Invent-Your-Computer-Games-Python-ebook/dp/B01MS66Y6M). **Latter chapters of this book are on PyGame**
+
 Further Reading on Python - this will help you prepare for your second year module COM5013 Algorithms and Data Structures:
 * [Lee, K.D. & Hubbard, S. (2024). 2nd Ed. Data Structures and Algorithms in Python. Springer. ISBN: 978-3319130712](https://link.springer.com/book/10.1007/978-3-031-42209-6?source=shoppingads&locale=en-gb&gad_source=1&gclid=Cj0KCQjw97SzBhDaARIsAFHXUWDt_ihfvDNYsJazJmEltDpFLpuzelIYEP721E63KrRTVf9mdJCy68EaAn8EEALw_wcB). **Worth reading this in advance of Level 5, especially if you're planning to COM5013 Algorithms.** 
 
