@@ -5,12 +5,16 @@ In addition to our [COM4008 Lecture Recordings](https://www.youtube.com/playlist
 
 * [McGrath, M. (2024) 3rd Ed. Coding for beginners in easy steps: Modern Programming for All Ages. In Easy Steps Limited. ISBN: 978-1840789751](https://ineasysteps.com/products-page/coding-for-beginners-in-easy-steps-3rd-edition/) **3rd edition expected July 2024**
 
-* [Sweigart, A. (2016) 4th Ed. Invent Your Own Computer Games with Python. No Starch Press. ISBN: 978-1593277956](https://www.amazon.co.uk/Invent-Your-Computer-Games-Python-ebook/dp/B01MS66Y6M). **Latter chapters of this book are on PyGame**
+* [Sweigart, A. (2016). 4th Ed. Invent Your Own Computer Games with Python. No Starch Press. ISBN: 978-1593277956](https://www.amazon.co.uk/Invent-Your-Computer-Games-Python-ebook/dp/B01MS66Y6M). **Latter chapters of this book are on PyGame**
+
+* [Karb, I. (2022). Object-Oriented Python: Master OOP by Building Games and GUIs. No Starch Press. ISBN: 978-1718502062](https://www.amazon.co.uk/Object-Oriented-Python-Master-Building-Games-ebook/dp/B0957SHYQL/ref=reads_cwrtbar_d_sccl_1_6/260-4359293-1138761?pd_rd_w=HB6vw&content-id=amzn1.sym.19e4b020-96d3-4581-93aa-2c1fda36741c&pf_rd_p=19e4b020-96d3-4581-93aa-2c1fda36741c&pf_rd_r=DD130ASX3MWYHW97SHKE&pd_rd_wg=pjchx&pd_rd_r=f4b43b2f-364a-4c81-a641-4423ba35139c&pd_rd_i=B0957SHYQL&psc=1)
 
 Further Reading on Python - this will help you prepare for your second year module COM5013 Algorithms and Data Structures:
 * [Lee, K.D. & Hubbard, S. (2024). 2nd Ed. Data Structures and Algorithms in Python. Springer. ISBN: 978-3319130712](https://link.springer.com/book/10.1007/978-3-031-42209-6?source=shoppingads&locale=en-gb&gad_source=1&gclid=Cj0KCQjw97SzBhDaARIsAFHXUWDt_ihfvDNYsJazJmEltDpFLpuzelIYEP721E63KrRTVf9mdJCy68EaAn8EEALw_wcB). **Worth reading this in advance of Level 5, especially if you're planning to COM5013 Algorithms.** 
 
-* [Sweigart, A. (2020). Beyond the Basic Stuff with Python: Best Practices for Writing Clean Code. IBSN: 978-1593279660](https://www.amazon.co.uk/Python-Beyond-Basics-Al-Sweigart-ebook/dp/B07S2N8Q48/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=).
+* [Sweigart, A. (2020). Beyond the Basic Stuff with Python: Best Practices for Writing Clean Code. No Starch Press. IBSN: 978-1593279660](https://www.amazon.co.uk/Python-Beyond-Basics-Al-Sweigart-ebook/dp/B07S2N8Q48/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=).
+
+
 
 ### 🎥 Video lecture series:
    David Malan from Harvard has produced some excellent video lectures that introduce topics in Computer Science and Python programming.
