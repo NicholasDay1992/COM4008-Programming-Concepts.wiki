@@ -4,7 +4,7 @@
 
 ### Python Basics:
 The basics - start here if you're new to programming.    
-  [01 Python Basics](https://www.youtube.com/watch?v=9yCSlN2VLSQ)  
+  [01 Python Basics](https://youtu.be/6aRLdc1XKrU)  
   [02 Python Conditionals](https://www.youtube.com/watch?v=cNAdWBN9GAs)  
   [03 Python OOP](https://www.youtube.com/watch?v=RZeZ1Ig0T_E)  
   [04 Python Types](https://www.youtube.com/watch?v=MDZX59Lrc_g)  
