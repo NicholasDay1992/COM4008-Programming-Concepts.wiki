@@ -6,7 +6,7 @@
 The basics - start here if you're new to programming. 
 * 🎥 [00 Welcome to COM4008](https://youtu.be/KS5y_Tj6yqQ?si=DCoCLrbxKbSn0Yi8). 
 * 🎥 [0.5 Environment Setup](https://www.youtube.com/watch?v=xtsEeR_-GJ4)  
-* 🎥 [01 Python Basics](https://youtu.be/6aRLdc1XKrU) 📝 [Slides and exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/01%20Python%20Basics/01%20Python%20Basics.ipynb)  
+* 🎥 [01 Python Basics](https://youtu.be/6aRLdc1XKrU) 📝 [01 Notebook](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/01%20Python%20Basics/01%20Python%20Basics.ipynb)  
 * 🎥 [02 Python Conditionals](https://youtu.be/ypDZl5sY2PA)  
   [03 Python OOP](https://www.youtube.com/watch?v=RZeZ1Ig0T_E)  
   [04 Python Types](https://www.youtube.com/watch?v=MDZX59Lrc_g)  
