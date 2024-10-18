@@ -4,7 +4,8 @@
 
 ### Python Basics:
 The basics - start here if you're new to programming.    
-  [00 Welcome to COM4008](https://youtu.be/KS5y_Tj6yqQ?si=DCoCLrbxKbSn0Yi8).    
+  [00 Welcome to COM4008](https://youtu.be/KS5y_Tj6yqQ?si=DCoCLrbxKbSn0Yi8). 
+    [0.5 Environment Setup](https://www.youtube.com/watch?v=xtsEeR_-GJ4)   
     [01 Python Basics](https://youtu.be/6aRLdc1XKrU)  
   [02 Python Conditionals](https://youtu.be/ypDZl5sY2PA)  
   [03 Python OOP](https://www.youtube.com/watch?v=RZeZ1Ig0T_E)  
