@@ -8,8 +8,8 @@ The basics - start here if you're new to programming.
 * 🎥 [0.5 Environment Setup](https://www.youtube.com/watch?v=xtsEeR_-GJ4)  
 * 🎥 [01 Python Basics](https://youtu.be/6aRLdc1XKrU) 📝 [01 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/01%20Python%20Basics/01%20Python%20Basics.ipynb)  
 * 🎥 [02 Python Conditionals](https://youtu.be/ypDZl5sY2PA) 📝 [02 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/02%20Python%20Conditionals/02%20Python%20Conditionals.ipynb)
-  [03 Python OOP](https://www.youtube.com/watch?v=RZeZ1Ig0T_E)  
-  [04 Python Types](https://www.youtube.com/watch?v=MDZX59Lrc_g)  
+* [03 Python OOP](https://www.youtube.com/watch?v=RZeZ1Ig0T_E)  
+* [04 Python Types](https://www.youtube.com/watch?v=MDZX59Lrc_g)  
 
 ### Python Libraries: 
 With basics down, let's explore some useful libraries to extend what we can do in Python.  
