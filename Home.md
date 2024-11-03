@@ -12,7 +12,7 @@ The basics - start here if you're new to programming.
 * 🎥 [04 Python Types](https://www.youtube.com/watch?v=MDZX59Lrc_g) 📝 [04 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/04%20Python%20Data%20Types/04%20Python%20Data%20Structures.ipynb)  
 
 ### Python Libraries: 
-With basics down, let's explore some useful libraries to extend what we can do in Python.  
+With the basics down, let's explore some useful libraries to extend what we can do in Python.  
 * 🎥 [05 Python Exceptions & Validation](https://youtu.be/qId30tSr-iQ?si=MGJIPNYRACDTROIg) 📝 [05 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/05%20Python%20Exceptions%20/05%20Python%20Exceptions.ipynb)    
 * 🎥 [06 Python Imports & APIs](https://youtu.be/W7-CC06HGw4?si=Db9mN3auqHdGENGf) 📝 [06 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/06%20Python%20Imports%20and%20APIs/06%20Python%20Imports.ipynb)
 * 🎥 [07 Python Data - Numpy & Pandas]() 📝 [07 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/07%20Python%20Numpy/07%20Python%20Numpy.ipynb)
@@ -23,15 +23,15 @@ With basics down, let's explore some useful libraries to extend what we can do i
 Here we explore some useful frameworks for developing a simple game in Python's PyGame and C#'s Unity.  
 * 🎥 [09 Python PyGame I]() 📝 [09 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/09%20PyGame%20I/09%20Python%20PyGame%20I.ipynb)
 * 🎥 [10 Python PyGame II]() 📝 [10 Notebook - Slides & Exercises]() 
-  [11 Unity I] Coming soon...  
-  [12 Unity II] Coming soon...      
+* [11 Unity I] Coming soon...  
+* [12 Unity II] Coming soon...      
 
 ### Software Engineering
-Here we explore crucial stages of project development and discuss the best practices used in industry today.   
-  [13 Software Development Approaches - Waterfall to Agile](https://youtu.be/yP7wq6Q8zaM).  
-  [14 Design - UML to Wireframing and Storyboarding](https://youtu.be/eXiX5Zr-MN8).   
-  [15 Reliable Coding_Debugging] Coming soon...   
-  [16 Testing] Coming soon...
+Here we explore crucial stages of project development and discuss the best practices used in industry today.  
+* 🎥 [13 Software Development Approaches - Waterfall to Agile](https://youtu.be/yP7wq6Q8zaM).  
+* 🎥 [14 Design - UML to Wireframing and Storyboard]()(https://youtu.be/eXiX5Zr-MN8).   
+* [15 Reliable Coding_Debugging] Coming soon...   
+* [16 Testing] Coming soon...
 
 
 ### Optional Content: Alternate Languages 
