@@ -15,13 +15,14 @@ The basics - start here if you're new to programming.
 With basics down, let's explore some useful libraries to extend what we can do in Python.  
 * 🎥 [05 Python Exceptions & Validation](https://youtu.be/qId30tSr-iQ?si=MGJIPNYRACDTROIg) 📝 [05 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/05%20Python%20Exceptions%20/05%20Python%20Exceptions.ipynb)    
 * 🎥 [06 Python Imports & APIs](https://youtu.be/W7-CC06HGw4?si=Db9mN3auqHdGENGf) 📝 [06 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/06%20Python%20Imports%20and%20APIs/06%20Python%20Imports.ipynb)
-* [07 Python Data - Numpy & Pandas] Coming soon... 
-* [08 Python Web - Flask] Coming soon...
+* 🎥 [07 Python Data - Numpy & Pandas]() 📝 [07 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/07%20Python%20Numpy/07%20Python%20Numpy.ipynb)
+* 🎥 [08 Python Web - Flask]() 📝 [08 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/08%20Python%20Flask/08%20Python%20Flask.ipynb)
+
 
 ### Game Frameworks 
 Here we explore some useful frameworks for developing a simple game in Python's PyGame and C#'s Unity.  
-  [09 PyGame I](https://www.youtube.com/watch?v=HGZy4aLKGmI)  
-  [10 PyGame II] Coming soon...  
+* 🎥 [09 Python PyGame I]() 📝 [09 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/09%20PyGame%20I/09%20Python%20PyGame%20I.ipynb)
+* 🎥 [10 Python PyGame II]() 📝 [10 Notebook - Slides & Exercises]() 
   [11 Unity I] Coming soon...  
   [12 Unity II] Coming soon...      
 
