@@ -15,7 +15,7 @@ The basics - start here if you're new to programming.
 With the basics down, let's explore some useful libraries to extend what we can do in Python.  
 * 🎥 [05 Python Exceptions & Validation](https://youtu.be/qId30tSr-iQ?si=MGJIPNYRACDTROIg) 📝 [05 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/05%20Python%20Exceptions%20/05%20Python%20Exceptions.ipynb)    
 * 🎥 [06 Python Imports & APIs](https://youtu.be/W7-CC06HGw4?si=Db9mN3auqHdGENGf) 📝 [06 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/06%20Python%20Imports%20and%20APIs/06%20Python%20Imports.ipynb)
-* 🎥 [07 Python Data - Numpy & Pandas]() 📝 [07 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/07%20Python%20Numpy/07%20Python%20Numpy.ipynb)
+* 🎥 [07 Python Data - Numpy & Pandas](https://youtu.be/zdRcGigjyL8) 📝 [07 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/07%20Python%20Numpy/07%20Python%20Numpy.ipynb)
 * 🎥 [08 Python Web - Flask]() 📝 [08 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/08%20Python%20Flask/08%20Python%20Flask.ipynb)
 
 
