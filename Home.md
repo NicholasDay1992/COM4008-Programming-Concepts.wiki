@@ -23,8 +23,8 @@ With the basics down, let's explore some useful libraries to extend what we can 
 Here we explore some useful frameworks for developing a simple game in Python's PyGame and C#'s Unity.  
 * 🎥 [09 Python PyGame I](https://youtu.be/zUqOtottCCU) 📝 [09 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/09%20PyGame%20I/09%20Python%20PyGame%20I.ipynb)
 * 🎥 [10 Python PyGame II](https://youtu.be/gqHT0T3Odfo) 📝 [10 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/10%20PyGame%20II/10%20Python%20PyGame%20II.ipynb) 
-* [11 Unity I] Coming soon...  
-* [12 Unity II] Coming soon...      
+* 🎥 [11 Unity I] Coming soon... 📝 [11 Slides - Unity Walkthrough](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/11%20Unity%20I%20(C%23)/11%20Unity%20I%20-%20Super%20Mario%20Bros.pdf) 
+* 🎥 [12 Unity II] Coming soon... 📝 [12 Slides - Unity Walkthrough]   
 
 ### Software Engineering
 Here we explore crucial stages of project development and discuss the best practices used in industry today.  
