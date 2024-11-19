@@ -24,7 +24,7 @@ Here we explore some useful frameworks for developing a simple game in Python's 
 * 🎥 [09 PyGame - Space Invaders I](https://youtu.be/zUqOtottCCU) 📝 [09 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/09%20PyGame%20I/09%20Python%20PyGame%20I.ipynb)
 * 🎥 [10 PyGame - Space Invaders II](https://youtu.be/gqHT0T3Odfo) 📝 [10 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/10%20PyGame%20II/10%20Python%20PyGame%20II.ipynb) 
 * 🎥 [11 C# Unity - Super Mario Bros I](https://www.youtube.com/watch?v=eV0QqjFHVvE) 📝 [11 Slides - Unity Walkthrough](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/11%20Unity%20I%20(C%23)/11%20Unity%20I%20-%20Super%20Mario%20Bros.pdf) 
-* 🎥 [12 C# Unity - Super Mario Bros II] Coming soon... 📝 [12 Slides - Unity Walkthrough](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/12%20Unity%20(C%23)%20II/12%20Unity%20II%20-%20Super%20Mario%20Bros.pdf)  
+* 🎥 [12 C# Unity - Super Mario Bros II](https://youtu.be/A1-gVZgKwwg?si=NOCSNG12PyqJuIxI) 📝 [12 Slides - Unity Walkthrough](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/12%20Unity%20(C%23)%20II/12%20Unity%20II%20-%20Super%20Mario%20Bros.pdf)  
 
 ### Software Engineering
 Here we explore crucial stages of project development and discuss the best practices used in industry today.  
