@@ -28,7 +28,7 @@ Here we explore some useful frameworks for developing a simple game in Python's 
 
 ### Software Engineering
 Here we explore crucial stages of project development and discuss the best practices used in industry today.  
-* 🎥 [13 Software Development Approaches - Waterfall to Agile](https://youtu.be/yP7wq6Q8zaM).  
+* 🎥 [13 Software Development Approaches - Waterfall to Agile](https://youtu.be/yP7wq6Q8zaM). [13 Slides](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/09%20PyGame%20I/09%20Python%20PyGame%20I.ipynb) 
 * 🎥 [14 Design - UML to Wireframing and Storyboard](https://youtu.be/eXiX5Zr-MN8).   
 * [15 Reliable Coding_Debugging] Coming soon...   
 * [16 Testing] Coming soon...
