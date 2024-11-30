@@ -38,7 +38,6 @@ Here we explore crucial stages of project development and discuss the best pract
 ### Optional Content: Alternate Languages 
 If you're looking for more content on other languages, here's some material from previous runs of COM4008:  
   [Optional - Introduction to C/C++](https://www.youtube.com/watch?v=4BcS-TK-V5I).  
-  [Optional - C++ Unreal]()  
   [Optional - Introduction to C#](https://www.youtube.com/watch?v=hxgoX1qrUUU)  
   [Optional - Introduction to Java](https://www.youtube.com/watch?v=5GskGQcIr00)  
   [Optional - Java Greenfoot](https://youtu.be/Rk7PMeqDoVM)
