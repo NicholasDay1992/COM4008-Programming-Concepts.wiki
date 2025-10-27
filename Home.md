@@ -8,15 +8,21 @@ The basics - start here if you're new to programming.
 * 🎥 [0.5 Environment Setup](https://www.youtube.com/watch?v=xtsEeR_-GJ4)  
 * 🎥 [01 Python Basics](https://youtu.be/meKvCzPIhzU) 📝 [01 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/01%20Python%20Basics/01%20Python%20Basics.ipynb)  
 * 🎥 [02 Python Conditionals](https://youtu.be/Ac3BS0ksg4s) 📝 [02 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/02%20Python%20Conditionals/02%20Python%20Conditionals.ipynb)
-* 🎥 [03 Python Types I - Lists and Tuples](https://youtu.be/3gzhu7DoNT0)📝 [03 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/03%20Python%20Data%20Types%20I/03%20Python%20Lists%20and%20Tuples.ipynb)
-* 🎥 [04 Python Types II - Sets and Dictionaries](https://www.youtube.com/watch?v=FcSwGPMbm-U) 📝 [04 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/04%20Python%20Data%20Types%20II/04%20Python%20Sets%20and%20Dictionaries.ipynb)  
 
-### Python Libraries: 
-With the basics down, let's explore some useful libraries to extend what we can do in Python.  
+### Python Data Structures:
+Let's start collecting data together in different structures. 
+* 🎥 [03 Python Types I - Lists and Tuples](https://youtu.be/3gzhu7DoNT0)📝 [03 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/03%20Python%20Data%20Types%20I/03%20Python%20Lists%20and%20Tuples.ipynb)
+* 🎥 [04 Python Types II - Sets and Dictionaries](https://www.youtube.com/watch?v=FcSwGPMbm-U) 📝 [04 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/04%20Python%20Data%20Types%20II/04%20Python%20Sets%20and%20Dictionaries.ipynb)
+  
+### Python Exceptions and File Handling:  
+Let's now start to understand the types of Errors that can be thrown, and guard against them.  
 * 🎥 [05 Python Exceptions & Validation](https://www.youtube.com/watch?v=INvNyhjdsyY) 📝 [05 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/05%20Python%20Exceptions%20/05%20Python%20Exceptions.ipynb)    
 * 🎥 [06 Python Imports & File IO](https://youtu.be/mO_YFFa7wEU) 📝 [06 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/06%20Python%20Imports%20and%20APIs/06%20Python%20Imports.ipynb)
-* 🎥 [07 Python Data - Numpy & Pandas](https://youtu.be/zdRcGigjyL8) 📝 [07 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/07%20Python%20Numpy/07%20Python%20Numpy.ipynb)
-* 🎥 [08 Python Web - Flask](https://youtu.be/XM_sc84CFG8) 📝 [08 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/08%20Python%20Flask/08%20Python%20Flask.ipynb)
+
+### Python Object Oriented Programming (OOP):  
+With the basics down, let's look at the OOP paradigm to encapsulate variables and functions together in Classes. 
+* 🎥 [07 Python Classes and Objects](https://youtu.be/zdRcGigjyL8) 📝 [07 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/07%20Python%20OOP%20I/07%20Python%20Classes%20and%20Objects.ipynb)
+* 🎥 [08 Python Inheritance](https://youtu.be/XM_sc84CFG8) 📝 [08 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/08%20Python%20Flask/08%20Python%20Flask.ipynb)
 
 
 ### Game Frameworks 
