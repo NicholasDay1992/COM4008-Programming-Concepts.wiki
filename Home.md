@@ -22,7 +22,7 @@ Let's now start to understand the types of Errors that can be thrown, and guard 
 ### Python Object Oriented Programming (OOP):  
 With the basics down, let's look at the OOP paradigm to encapsulate variables and functions together in Classes. 
 * 🎥 [07 Python Classes and Objects](https://youtu.be/nvmZh9j-FYs) 📝 [07 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/07%20Python%20OOP%20I/07%20Python%20Classes%20and%20Objects.ipynb)
-* 🎥 [08 Python Inheritance](https://youtu.be/XM_sc84CFG8) 📝 [08 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/08%20Python%20OOP%20II/08%20Python%20Inheritance.ipynb)
+* 🎥 [08 Python Inheritance](https://youtu.be/b0FE5nQCDYU) 📝 [08 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/08%20Python%20OOP%20II/08%20Python%20Inheritance.ipynb)
 
 
 ### Game Frameworks 
