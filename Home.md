@@ -27,7 +27,7 @@ With the basics down, let's look at the OOP paradigm to encapsulate variables an
 ### Python Computer Vision, Data Science and Web:
 Let's go back to Numpy Arrays and see how this applies in Computer Vision and Data Science 
 * 🎥 [09 Python Numpy](https://youtu.be/X1Maw9qrZXg) 📝 [09 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/09%20Python%20Numpy/09%20Python%20Numpy.ipynb)
-* 🎥 [10 Python Flask](https://youtu.be/X1Maw9qrZXg) 📝 [10 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/07%20Python%20OOP%20I/07%20Python%20Classes%20and%20Objects.ipynb)
+* 🎥 [10 Python Flask](https://youtu.be/X1Maw9qrZXg) 📝 [10 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/10%20Python%20Flask/10%20Python%20Flask.ipynb)
 
 ### Game Frameworks 
 Here we explore some useful frameworks for developing a simple game in Python's PyGame and C#'s Unity.  
