@@ -24,13 +24,17 @@ With the basics down, let's look at the OOP paradigm to encapsulate variables an
 * 🎥 [07 Python Classes and Objects](https://youtu.be/nvmZh9j-FYs) 📝 [07 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/07%20Python%20OOP%20I/07%20Python%20Classes%20and%20Objects.ipynb)
 * 🎥 [08 Python Inheritance](https://youtu.be/b0FE5nQCDYU) 📝 [08 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/08%20Python%20OOP%20II/08%20Python%20Inheritance.ipynb)
 
+### Python Computer Vision, Data Science and Web:
+Let's go back to Numpy Arrays and see how this applies in Computer Vision and Data Science 
+* 🎥 [09 Python Numpy](https://youtu.be/X1Maw9qrZXg) 📝 [09 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/07%20Python%20OOP%20I/07%20Python%20Classes%20and%20Objects.ipynb)
+* 🎥 [10 Python Flask](https://youtu.be/X1Maw9qrZXg) 📝 [10 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/07%20Python%20OOP%20I/07%20Python%20Classes%20and%20Objects.ipynb)
 
 ### Game Frameworks 
 Here we explore some useful frameworks for developing a simple game in Python's PyGame and C#'s Unity.  
-* 🎥 [09 PyGame - Space Invaders I](https://youtu.be/zUqOtottCCU) 📝 [09 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/09%20PyGame%20I/09%20Python%20PyGame%20I.ipynb)
-* 🎥 [10 PyGame - Space Invaders II](https://youtu.be/gqHT0T3Odfo) 📝 [10 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/10%20PyGame%20II/10%20Python%20PyGame%20II.ipynb) 
-* 🎥 [11 C# Unity - Super Mario Bros I](https://www.youtube.com/watch?v=eV0QqjFHVvE) 📝 [11 Slides - Unity Walkthrough](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/11%20Unity%20I%20(C%23)/11%20Unity%20I%20-%20Super%20Mario%20Bros.pdf) 
-* 🎥 [12 C# Unity - Super Mario Bros II](https://youtu.be/A1-gVZgKwwg?si=NOCSNG12PyqJuIxI) 📝 [12 Slides - Unity Walkthrough](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/12%20Unity%20(C%23)%20II/12%20Unity%20II%20-%20Super%20Mario%20Bros.pdf)  
+* 🎥 [11 PyGame - Space Invaders I](https://youtu.be/zUqOtottCCU) 📝 [09 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/09%20PyGame%20I/09%20Python%20PyGame%20I.ipynb)
+* 🎥 [12 PyGame - Space Invaders II](https://youtu.be/gqHT0T3Odfo) 📝 [10 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/10%20PyGame%20II/10%20Python%20PyGame%20II.ipynb) 
+* 🎥 [13 C# Unity - Super Mario Bros I](https://www.youtube.com/watch?v=eV0QqjFHVvE) 📝 [11 Slides - Unity Walkthrough](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/11%20Unity%20I%20(C%23)/11%20Unity%20I%20-%20Super%20Mario%20Bros.pdf) 
+* 🎥 [14 C# Unity - Super Mario Bros II](https://youtu.be/A1-gVZgKwwg?si=NOCSNG12PyqJuIxI) 📝 [12 Slides - Unity Walkthrough](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/12%20Unity%20(C%23)%20II/12%20Unity%20II%20-%20Super%20Mario%20Bros.pdf)  
 
 ### Software Engineering
 Here we explore crucial stages of project development and discuss the best practices used in industry today.  
