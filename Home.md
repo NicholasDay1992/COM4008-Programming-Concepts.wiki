@@ -40,8 +40,8 @@ Here we explore some useful frameworks for developing a simple game in Python's 
 
 ### Software Engineering
 Here we explore crucial stages of project development and discuss the best practices used in industry today.  
-* 🎥 [15 GitHub, Requirements and Design](https://youtu.be/iQKBmaXRI2o). 📝 [15 Slides](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/15%20Requirements%20and%20Design/15%20SoftEng_Req_Design.pdf) 
-* 🎥 [16 Reliable Programming and Testing](https://youtu.be/fThWckY-7ao?si=ENh9c_LIBys9ELvM). 📝 [16 Slides](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/16%20Reliable%20Programming%20and%20Testing/16%20Reliable%20Programming%20and%20Testing.pdf)
+* 🎥 [15 GitHub, Requirements and Design](https://youtu.be/iQKBmaXRI2o) 📝 [15 Slides](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/15%20Requirements%20and%20Design/15%20SoftEng_Req_Design.pdf) 
+* 🎥 [16 Reliable Programming and Testing](https://youtu.be/fThWckY-7ao?si=ENh9c_LIBys9ELvM) 📝 [16 Slides](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/16%20Reliable%20Programming%20and%20Testing/16%20Reliable%20Programming%20and%20Testing.pdf)
 
 {% comment %}
 * 🎥 [13 Software Development Approaches - Waterfall to Agile](https://youtu.be/fThWckY-7ao?si=ENh9c_LIBys9ELvM). 📝 [13 Slides](https://github.com/NicholasDay1992/COM4008-Programming-Concepts/blob/main/13%20User%20Requirements%20%26%20GitHub/13%20Software%20Engineering_Requirements.pdf) 
